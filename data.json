@@ -200,7 +200,7 @@
     "Description_de": "Für uns ist&nbsp;„Let’s Go!“&nbsp;nicht einfach nur ein Slogan, sondern eine Einstellung. Wir lieben Technik und wir wollen begeistern. Wir haben Spaß und wir wollen inspirieren. Unsere Kunden und unser Team. Deshalb suchen wir Menschen, die diesen S[ ... ]",
     "Training_de": "Kaufmann/-frau im Einzelhandel",
     "Training": "vendeur au détail",
-    "description": "Pour nous, « C’est parti ! » n’est pas qu’un slogan, c’est un état d’esprit. Nous sommes passionnés de technologie et nous voulons inspirer. Nous prenons du plaisir et nous voulons inspirer, nos clients comme nos équipes. C’est pourquoi nous recherchons des personnes qui partagent cet esprit.",
+    "description": "Pour nous, « C’est parti ! » n’est pas qu’un slogan, c’est un état d’esprit. Nous sommes passionnés de technologie et nous voulons inspirer. Nous aimons travailler dans la bonne humeur et nous voulons inspirer nos clients et nos équipes. C’est pourquoi nous recherchons des personnes qui partagent cet esprit.",
     "title": "Apprentissage comme vendeur en magasin"
   },
   {
@@ -234,7 +234,7 @@
     "Description_de": "Dein Berufsbild:Du möchtest irgendwas mit Mathe machen, aber so praxisnah wie möglich? Dann studiere Elektro- und Informationstechnik mit vertiefter Praxis bei Siemens Mobility und krempele schon mal die Ärmel hoch! Ingenieure (w/m/d) der Elektro- un[ ... ]",
     "Training_de": "Duales Studium Elektro- und Informationstechnik",
     "Training": "Double cursus en génie électrique et informatique",
-    "description": "Votre parcours professionnel : Vous souhaitez travailler dans le domaine des mathématiques, mais avec une orientation aussi pratique que possible ? Alors, étudiez le génie électrique et informatique avec une expérience pratique approfondie chez Siemens Mobility et préparez-vous à retrousser vos manches ! Ingénieurs en génie électrique et informatique (H/F/D) [...]",
+    "description": "Votre parcours professionnel : Vous souhaitez travailler dans le domaine des mathématiques, mais avec une orientation pratique ? Alors, étudiez le génie électrique et informatique et bénéficiez d’une expérience pratique approfondie chez Siemens Mobility ! Ingénieurs en génie électrique et informatique (H/F/D) [...]",
     "title": "Programme de génie électrique et informatique (B.Ing.) avec une expérience pratique approfondie 2025"
   },
   {
@@ -523,7 +523,7 @@
     "Description_de": "Unsere ACHAT Gruppe mit aktuell fast 50 Hotels und über 1.300 Mitarbeitenden sorgen täglich dafür, dass sich unsere Gäste wohlfühlen.Wir suchen professionelle Unterstützung, die wie wir, Lust auf einen innovativen, zukunftsorientierten und echt guten[ ... ]",
     "Training_de": "Hotelfachmann/-frau",
     "Training": "spécialiste hôtelier",
-    "description": "Notre groupe ACHAT, qui compte actuellement près de 50 hôtels et plus de 1 300 collaborateurs, veille chaque jour au confort de ses clients. Nous recherchons des professionnels qui, comme nous, sont passionnés par un environnement innovant, tourné vers l’avenir et véritablement axé sur l’excellence.",
+    "description": "Notre groupe ACHAT, qui compte près de 50 hôtels et plus de 1 300 collaborateurs, veille au confort quotidien de ses clients. Nous recherchons des professionnels qui, comme nous, sont passionnés par un environnement innovant, tourné vers l’avenir et visant l’excellence. [...]",
     "title": "Spécialiste hôtelière stagiaire / spécialiste hôtelière (femme)"
   },
   {
@@ -694,7 +694,7 @@
     "Training_de": "Pflegefachmann/-frau",
     "Training": "Infirmière autorisée",
     "description": "Vous recherchez une carrière variée et prometteuse ? Vous aimez travailler en équipe ? Vous souhaitez comprendre le fonctionnement du corps humain et les soins prodigués en médecine moderne ? Vous recherchez une entreprise de formation ? […]",
-    "title": "Formation en soins infirmiers (homme/femme)"
+    "title": "formation en soins infirmiers"
   },
   {
     "url_source": "https://www.ausbildung.de/stellen/ausbildung-ergotherapeut-in-m-w-d-bei-krankenhaus-stiftung-der-niederbronner-schwestern-in-speyer-01f86c92-db4f-43e3-b654-7ff4c8dddd6a/",
@@ -726,7 +726,7 @@
     "date": "2024-12-22T11:52:36Z",
     "Description_de": "In der dreijährigen Ausbildung erwerben Sie ein breites Spektrum an Fähigkeiten und Fertigkeiten in verschiedensten Bereichen der Medizin/Physiotherapie.Inhalte sind unter anderem folgende Module: Bewegungssystem: Hier wird schwerpunktmäßig die funkti[ ... ]",
     "Training_de": "Physiotherapeut/in",
-    "Training": "Physiothérapeute",
+    "Training": "physiothérapeute",
     "description": "Au cours de ce programme de formation de trois ans, vous acquerrez un large éventail de compétences dans divers domaines de la médecine et de la physiothérapie. Le cursus comprend les modules suivants : Système musculo-squelettique : Ce module est principalement axé sur les aspects fonctionnels [...]",
     "title": "formation de physiothérapeute"
   },
@@ -744,7 +744,7 @@
     "Description_de": "Eine Pflegefachkraft in einem Krankenhaus hat eine Vielzahl von Aufgaben, die sich je nach Fachgebiet, Abteilung und spezifischem Bedarf der Patienten variieren können. Hier sind einige typische Aufgaben, die Pflegefachkräfte ausführen könnten:Medizi[ ... ]",
     "Training_de": "Pflegefachmann/-frau",
     "Training": "Infirmière autorisée",
-    "description": "Une infirmière en milieu hospitalier effectue une grande variété de tâches qui peuvent varier selon sa spécialité, son service et les besoins spécifiques des patients. Voici quelques tâches typiques qu'elle peut être amenée à réaliser : Médicales […]",
+    "description": "Une infirmière en milieu hospitalier effectue un large éventail de tâches qui peuvent varier selon sa spécialité, son service et les besoins spécifiques des patients. Voici quelques tâches typiques qu'elle peut être amenée à réaliser : Médicales […]",
     "title": "formation en soins infirmiers"
   },
   {
@@ -778,7 +778,7 @@
     "Description_de": "Pflegefachpersonen sind für die bestmögliche Versorgung und Betreuung der Patient*innen im ambulanten und stationären Bereich verantwortlich. Sie werden zur Pflege von Menschen aller Altersstufen und in allen Versorgungsbereichen (z.B. Krankenhäuser,[ ... ]",
     "Training_de": "Pflegefachmann/-frau",
     "Training": "Infirmière autorisée",
-    "description": "Les professionnels infirmiers sont responsables de fournir les meilleurs soins et le meilleur soutien possibles aux patients, qu'ils soient hospitalisés ou en consultation externe. Ils sont employés pour soigner des personnes de tous âges et dans tous les contextes de soins (par exemple, les hôpitaux, [...]).",
+    "description": "Les professionnels infirmiers sont responsables de fournir les meilleurs soins et le meilleur soutien possibles aux patients, que ce soit en consultation externe ou en hospitalisation. Ils sont formés pour prendre en charge des personnes de tous âges et dans tous les contextes de soins (par exemple, les hôpitaux, [...]).",
     "title": "Formation en soins infirmiers - début avril 2025"
   },
   {
@@ -1781,7 +1781,7 @@
     "Description_de": "Unsere ACHAT Gruppe mit aktuell fast 50 Hotels und über 1.300 Mitarbeitenden sorgen täglich dafür, dass sich unsere Gäste wohlfühlen.Wir suchen professionelle Unterstützung, die wie wir, Lust auf einen innovativen, zukunftsorientierten und echt guten[ ... ]",
     "Training_de": "Hotelfachmann/-frau",
     "Training": "spécialiste hôtelier",
-    "description": "Notre groupe ACHAT, qui compte actuellement près de 50 hôtels et plus de 1 300 collaborateurs, veille chaque jour au confort de ses clients. Nous recherchons des professionnels qui, comme nous, sont passionnés par un environnement innovant, tourné vers l’avenir et véritablement axé sur l’excellence.",
+    "description": "Notre groupe ACHAT, qui compte près de 50 hôtels et plus de 1 300 collaborateurs, veille au confort quotidien de ses clients. Nous recherchons des professionnels qui, comme nous, sont passionnés par un environnement innovant, tourné vers l’avenir et visant l’excellence. [...]",
     "title": "Spécialiste hôtelière stagiaire / spécialiste hôtelière (femme)"
   },
   {
@@ -1917,8 +1917,8 @@
     "Description_de": "Du wünschst Dir einen abwechslungsreichen Beruf mit Zukunft?Du arbeitest gerne im Team?&nbsp;Du willst wissen, wie unser Körper funktioniert und wie Menschen in der modernen Medizin gepflegt werden?Du bist auf der Suche nach einem Ausbildungsbetrieb,[ ... ]",
     "Training_de": "Pflegefachmann/-frau",
     "Training": "Infirmière autorisée",
-    "description": "Vous recherchez une carrière variée et prometteuse ? Vous aimez travailler en équipe ? Vous souhaitez comprendre le fonctionnement du corps humain et les soins prodigués en médecine moderne ? Vous recherchez une entreprise de formation, [...]",
-    "title": "Formation en soins infirmiers (homme/femme)"
+    "description": "Vous recherchez une carrière variée et prometteuse ? Vous aimez travailler en équipe ? Vous souhaitez comprendre le fonctionnement du corps humain et les soins prodigués en médecine moderne ? Vous recherchez une entreprise de formation ? […]",
+    "title": "formation en soins infirmiers"
   },
   {
     "url_source": "https://www.ausbildung.de/stellen/ausbildung-ergotherapeut-in-m-w-d-bei-krankenhaus-stiftung-der-niederbronner-schwestern-in-speyer-01f86c92-db4f-43e3-b654-7ff4c8dddd6a/",
@@ -1950,7 +1950,7 @@
     "date": "2024-12-22T11:51:08Z",
     "Description_de": "In der dreijährigen Ausbildung erwerben Sie ein breites Spektrum an Fähigkeiten und Fertigkeiten in verschiedensten Bereichen der Medizin/Physiotherapie.Inhalte sind unter anderem folgende Module:Bewegungssystem: Hier wird schwerpunktmäßig die funkti[ ... ]",
     "Training_de": "Physiotherapeut/in",
-    "Training": "Physiothérapeute",
+    "Training": "physiothérapeute",
     "description": "Au cours de ce programme de formation de trois ans, vous acquerrez un large éventail de compétences dans divers domaines de la médecine et de la physiothérapie. Le cursus comprend les modules suivants : Système musculo-squelettique : Ce module est principalement axé sur les aspects fonctionnels [...]",
     "title": "formation de physiothérapeute"
   },
@@ -1968,7 +1968,7 @@
     "Description_de": "Eine Pflegefachkraft in einem Krankenhaus hat eine Vielzahl von Aufgaben, die sich je nach Fachgebiet, Abteilung und spezifischem Bedarf der Patienten variieren können. Hier sind einige typische Aufgaben, die Pflegefachkräfte ausführen könnten:Medizi[ ... ]",
     "Training_de": "Pflegefachmann/-frau",
     "Training": "Infirmière autorisée",
-    "description": "Une infirmière en milieu hospitalier effectue une grande variété de tâches qui peuvent varier selon sa spécialité, son service et les besoins spécifiques des patients. Voici quelques tâches typiques qu'elle peut être amenée à réaliser : Médicales […]",
+    "description": "Une infirmière en milieu hospitalier effectue un large éventail de tâches qui peuvent varier selon sa spécialité, son service et les besoins spécifiques des patients. Voici quelques tâches typiques qu'elle peut être amenée à réaliser : Médicales […]",
     "title": "formation en soins infirmiers"
   },
   {
@@ -2002,7 +2002,7 @@
     "Description_de": "Pflegefachpersonen sind für die bestmögliche Versorgung und Betreuung der Patient*innen im ambulanten und stationären Bereich verantwortlich. Sie werden zur Pflege von Menschen aller Altersstufen und in allen Versorgungsbereichen (z.B. Krankenhäuser,[ ... ]",
     "Training_de": "Pflegefachmann/-frau",
     "Training": "Infirmière autorisée",
-    "description": "Les professionnels infirmiers sont responsables de fournir les meilleurs soins et le meilleur soutien possibles aux patients, qu'ils soient hospitalisés ou en consultation externe. Ils sont employés pour soigner des personnes de tous âges et dans tous les contextes de soins (par exemple, les hôpitaux, [...]).",
+    "description": "Les professionnels infirmiers sont responsables de fournir les meilleurs soins et le meilleur soutien possibles aux patients, que ce soit en consultation externe ou en hospitalisation. Ils sont formés pour prendre en charge des personnes de tous âges et dans tous les contextes de soins (par exemple, les hôpitaux, [...]).",
     "title": "Formation en soins infirmiers - début avril 2025"
   },
   {
